@@ -4,7 +4,7 @@ Currently, pystitcher supports the following Fit options:
 
 |Option|Notes|
 -------|-----
-`/FitV`| Default, fit by page width
+`/FitV`| Fit by page width
 `/FitB`| Fit by complete page bounding box
 `/FitH`| Fit by page height
 `/FitBH`| Fit by width of bounding box
