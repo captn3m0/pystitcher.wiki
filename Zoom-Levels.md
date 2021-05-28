@@ -15,7 +15,7 @@ You can set the fit on a per bookmark basis, or on a global basis by using the a
 
 ```markdown
 fit: /Fit
-# Super Potato Book
+# Super Potato Book{: fit="/Fit"}
 
 # Volume 1
 
