@@ -5,10 +5,10 @@ Currently, pystitcher supports the following Fit options:
 |Option|Notes|
 -------|-----
 `/FitV`| Default, fit by page width
-'/FitB`| Fit by complete page bounding box
+`/FitB`| Fit by complete page bounding box
 `/FitH`| Fit by page height
-`/FitBH| Fit by width of bounding box
-`/FitBV| Fit by height of bounding box
+`/FitBH`| Fit by width of bounding box
+`/FitBV`| Fit by height of bounding box
 `/Fit` | Fit page, both horizontally and vertically.
 
 You can set the fit on a per bookmark basis, or on a global basis by using the attributes at the top of the file. Example:
