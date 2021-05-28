@@ -7,25 +7,25 @@ An easier way is to showcase what happens with all the cases. Given a PDF with t
 ## 1.pdf
 
 ```
-# Chapter 1
-# Chapter 2
-## Scene 1
-## Scene 2
+Chapter 1
+Chapter 2
+ Scene 1
+ Scene 2
 ```
 
 ## 2.pdf
 
 ```
-# Chapter 3
-# Chapter 4
-## Scene 3
-## Scene 4
+Chapter 3
+Chapter 4
+ Scene 3
+ Scene 4
 ```
 
 And the following input markdown file:
 
 ```
-# Volume 1
+# Volume X
 
 [Part 1](1.pdf)
 [Part 2](2.pdf)
@@ -38,7 +38,7 @@ Will result in 3 different variants depending on the value of `existing_bookmark
 The structure is identical to the input markdown:
 
 ```
-Volume 1
+Volume X
  Part 1
  Part 2
 ```
@@ -48,7 +48,7 @@ Volume 1
 The inner bookmarks of the PDF are flattened and nested inside the last known bookmark.
 
 ```
-Volume 1
+Volume X
  Part 1
   Chapter 1
   Chapter 2
@@ -66,7 +66,7 @@ Volume 1
 Similar to `flatten`, but the nested structure of the individual PDFs is maintained.
 
 ```
-Volume 1
+Volume X
  Part 1
   Chapter 1
   Chapter 2
