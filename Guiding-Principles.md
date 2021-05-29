@@ -1,5 +1,3 @@
-Guiding Principles
-
 These are the guiding principles behind pystitcher. When in doubt regarding a change, check here.
 
 ## Declarative
