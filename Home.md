@@ -5,6 +5,6 @@ Detailed configuration guide:
 - [[Zoom Levels]]
 - [[Existing Bookmarks]]
 - [[Metadata]]
-- [[PDF Attributes]] (Rotation)
+- [[PDF Attributes]] (Rotation, Choose Pages)
 
 `pystitcher` has a few [[Guiding Principles]] for its development.
