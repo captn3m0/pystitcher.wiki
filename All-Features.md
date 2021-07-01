@@ -1,6 +1,6 @@
 This document contains all possible edgecases and features that we might want in pystitcher down the line
 
-```
+````
 title: Hello World
 summary: Summary
 author: Author Name
@@ -22,24 +22,24 @@ keywords: list, of, keywords
 
 ### Scene 1
 
-``````
+```
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Id enim natura desiderat. Sin aliud quid voles, postea. Igitur ne dolorem quidem. Ostendit pedes et pectus.
 
 ![Photograph for 3-1](img/3-1.jpg)
-``````
+```
 
 ### Scene _X_
 
-``````
+```
 Notice the emphasis on (X) above in the Scene Title.
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Id enim natura desiderat. Sin aliud quid voles, postea. Igitur ne dolorem quidem. Ostendit pedes et pectus.
 
 ![Photograph for 3-1](img/3-1.jpg)
-``````
+```
 
 ## Chapter 4
 
-``````
+```
 We can quote inline [content][1]:
 
 > This is a [blockquote][2]
@@ -70,8 +70,8 @@ You can resolve references here or at the bottom of the doc:
 
 [1]: https://example.com
 
-``````
+```
 
 [2]: https://example.com
 
-```
+````
