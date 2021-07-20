@@ -2,6 +2,7 @@ Welcome to the pystitcher wiki!
 
 Detailed configuration guide:
 
+- [[Installation]]
 - [[Zoom Levels]]
 - [[Existing Bookmarks]]
 - [[Metadata]]
