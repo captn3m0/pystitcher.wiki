@@ -1,12 +1,12 @@
 `pystitcher` is written using Python and distributed as a python package using [PyPi](https://pypi.org/ "The Python Package Index"). You can install it using:
 
-## `pip`
+## pip
 
-You can use `pip` easily:
+You can use `pip` to install pystitcher:
 
 `pip install pystitcher`
 
-## [`pipx`](https://pypa.github.io/pipx/)
+## [pipx](https://pypa.github.io/pipx/)
 
 >pipx is a tool to help you install and run end-user applications written in Python. It's roughly similar to macOS's brew, JavaScript's npx, and Linux's apt.
 
