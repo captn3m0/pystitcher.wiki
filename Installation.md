@@ -4,7 +4,8 @@
 
 You can use `pip` to install pystitcher:
 
-`pip install pystitcher`
+`pip install pystitcher` (system wide)
+`pip install --user pystitcher` (user)
 
 ## [pipx](https://pypa.github.io/pipx/)
 
